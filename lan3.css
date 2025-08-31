@@ -1,0 +1,149 @@
+/* Basic Reset and Styles */
+body, html {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  background-color: rgba(15, 32, 39, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em 5%;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  color: #00ffea;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2em;
+}
+
+.nav-links a {
+  color: #00ffea;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00ffeacc;
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 5px;
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #72fff7;
+}
+
+/* Buttons */
+.btn-main {
+  background: #00ffe5;
+  color: #004d40;
+  padding: 1em 3em;
+  font-weight: 700;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px #00ffe5aa;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-main:hover {
+  transform: scale(1.1);
+  box-shadow: 0 14px 35px #00ffe5dd;
+}
+
+/* Info Sections */
+.info-section {
+  padding: 5em 15%;
+  text-align: center;
+}
+
+.info-section h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1em;
+  color: #00ffea;
+}
+
+/* Service Cards */
+.services {
+  background: rgba(0, 255, 234, 0.12);
+  padding: 6em 10%;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  gap: 3em;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: rgba(0, 255, 234, 0.18);
+  border-radius: 24px;
+  padding: 2em;
+  min-width: 280px;
+  box-shadow: 0 5px 15px #00ffe5aa;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 12px 35px #00ffe5dd;
+}
+
+.service-card h3 {
+  color: #00ffea;
+  margin-bottom: 0.75em;
+}
+
+/* Form Styling */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+}
+
+input, textarea {
+  padding: 1em;
+  border-radius: 16px;
+  border: none;
+  font-size: 1rem;
+  resize: none;
+  background-color: rgba(0, 255, 234, 0.08);
+  color: #00ffe5;
+}
+
+input::placeholder, textarea::placeholder
